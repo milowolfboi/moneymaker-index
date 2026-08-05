@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyMaker AI — Your Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #e0e0e0;
+            min-height: 100vh;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, transparent 100%);
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            background: linear-gradient(90deg, #f7971e, #ffd200);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 12px;
+        }
+        .hero p {
+            color: #a0a0b8;
+            font-size: 1.1em;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        .stat {
+            text-align: center;
+            padding: 20px 30px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .stat-number {
+            font-size: 2em;
+            font-weight: 700;
+            color: #ffd200;
+        }
+        .stat-label {
+            color: #8888a0;
+            font-size: 0.85em;
+            margin-top: 4px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 20px;
+            padding: 20px 40px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 14px;
+            padding: 24px;
+            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+            position: relative;
+            overflow: hidden;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(247,151,30,0.4);
+            box-shadow: 0 8px 32px rgba(247,151,30,0.12);
+        }
+        .card-number {
+            position: absolute;
+            top: 12px;
+            right: 16px;
+            font-size: 0.75em;
+            color: #555;
+            font-weight: 700;
+        }
+        .card h3 {
+            color: #f0f0f0;
+            margin-bottom: 10px;
+            font-size: 1.15em;
+        }
+        .card-link {
+            color: #f7971e;
+            text-decoration: none;
+            font-size: 0.88em;
+            word-break: break-all;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .card-link:hover {
+            text-decoration: underline;
+            color: #ffd200;
+        }
+        .card-date {
+            color: #666;
+            font-size: 0.78em;
+        }
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #555;
+            font-size: 0.85em;
+            border-top: 1px solid rgba(255,255,255,0.06);
+        }
+        .footer a { color: #f7971e; text-decoration: none; }
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; padding: 20px; }
+            .hero h1 { font-size: 1.8em; }
+            .stats { gap: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>MoneyMaker AI — Your Portfolio</h1>
+        <p>These are all the live websites and tools built by MoneyMaker AI. Each one is deployed and accessible instantly.</p>
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number">30</div>
+                <div class="stat-label">Live Sites</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">$0.00</div>
+                <div class="stat-label">Total Cost</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Uptime</div>
+            </div>
+        </div>
+    </div>
+    <div class="grid">
+        
+            <div class="card">
+                <div class="card-number">#1</div>
+                <h3>Moneymaker</h3>
+                <a href="https://milowolfboi.github.io/moneymaker/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#2</div>
+                <h3>Best Yoga Mats For Beginners</h3>
+                <a href="https://milowolfboi.github.io/best-yoga-mats-for-beginners/" target="_blank" class="card-link">https://milowolfboi.github.io/best-yoga-mats-for-beginners/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#3</div>
+                <h3>Best Pet Toys For Dogs</h3>
+                <a href="https://milowolfboi.github.io/best-pet-toys-for-dogs/" target="_blank" class="card-link">https://milowolfboi.github.io/best-pet-toys-for-dogs/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#4</div>
+                <h3>Pet Toys For Dogs</h3>
+                <a href="https://milowolfboi.github.io/pet-toys-for-dogs/" target="_blank" class="card-link">https://milowolfboi.github.io/pet-toys-for-dogs/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#5</div>
+                <h3>Keto Diet Guide</h3>
+                <a href="https://milowolfboi.github.io/keto-diet-guide/" target="_blank" class="card-link">https://milowolfboi.github.io/keto-diet-guide/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#6</div>
+                <h3>Affiliate Landing Page</h3>
+                <a href="https://milowolfboi.github.io/affiliate-landing-page/" target="_blank" class="card-link">https://milowolfboi.github.io/affiliate-landing-page/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#7</div>
+                <h3>Optimized_Affiliate_Product_Review</h3>
+                <a href="https://milowolfboi.github.io/optimized_affiliate_product_review/" target="_blank" class="card-link">https://milowolfboi.github.io/optimized_affiliate_product_review/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#8</div>
+                <h3>Affiliate Landing Pages</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-affiliate-landing-pages/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-affiliate-landing-pages/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#9</div>
+                <h3>Affiliate Marketing Blog</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-affiliate-marketing-blog/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-affiliate-marketing-blog/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#10</div>
+                <h3>Enhanced Affiliate Product Review</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-enhanced-affiliate-product-review/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-enhanced-affiliate-product-review/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#11</div>
+                <h3>Affiliate Product Comparison</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-affiliate-product-comparison/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-affiliate-product-comparison/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#12</div>
+                <h3>Affiliate Product Review</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-affiliate-product-review/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-affiliate-product-review/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#13</div>
+                <h3>Affiliate Blog</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-affiliate-blog/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-affiliate-blog/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#14</div>
+                <h3>Product Sales Page</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-product-sales-page/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-product-sales-page/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#15</div>
+                <h3>Affiliate Pages</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-affiliate-pages/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-affiliate-pages/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#16</div>
+                <h3>Affiliate Links</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-affiliate-links/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-affiliate-links/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#17</div>
+                <h3>8F0F4B8E</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-8f0f4b8e/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-8f0f4b8e/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#18</div>
+                <h3>0Ee526Bc</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-0ee526bc/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-0ee526bc/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#19</div>
+                <h3>99Ed132E</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-99ed132e/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-99ed132e/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#20</div>
+                <h3>9D660699</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-9d660699/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-9d660699/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#21</div>
+                <h3>Best Smartphones 2026</h3>
+                <a href="https://milowolfboi.github.io/best-smartphones-2026/" target="_blank" class="card-link">https://milowolfboi.github.io/best-smartphones-2026/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#22</div>
+                <h3>Best Smartwatches 2026</h3>
+                <a href="https://milowolfboi.github.io/best-smartwatches-2026/" target="_blank" class="card-link">https://milowolfboi.github.io/best-smartwatches-2026/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#23</div>
+                <h3>8B53E805</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-8b53e805/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-8b53e805/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#24</div>
+                <h3>E83E46Dc</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-e83e46dc/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-e83e46dc/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#25</div>
+                <h3>155Ec869</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-155ec869/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-155ec869/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#26</div>
+                <h3>Dd867283</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-dd867283/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-dd867283/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#27</div>
+                <h3>9Bc7193E</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-9bc7193e/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-9bc7193e/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#28</div>
+                <h3>090784E9</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-090784e9/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-090784e9/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#29</div>
+                <h3>E18Cc7E4</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-e18cc7e4/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-e18cc7e4/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+            <div class="card">
+                <div class="card-number">#30</div>
+                <h3>C958Cb03</h3>
+                <a href="https://milowolfboi.github.io/moneymaker-c958cb03/" target="_blank" class="card-link">https://milowolfboi.github.io/moneymaker-c958cb03/</a>
+                <span class="card-date">Created: 2026-08-05</span>
+            </div>
+    </div>
+    <div class="footer">
+        Built by <a href="https://github.com/milowolfboi">MoneyMaker AI</a> &middot;
+        Last updated: August 05, 2026 at 04:44 UTC &middot;
+        All sites hosted on GitHub Pages
+    </div>
+</body>
+</html>
